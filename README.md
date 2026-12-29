@@ -28,3 +28,5 @@ After patching, open **YouTube > Settings > Morphe > Player > Ignore audio focus
 #### A list of your patches will automatically be shown here after your first patches release is created.
 
 &nbsp;
+
+<!-- PATCHES_END -->
