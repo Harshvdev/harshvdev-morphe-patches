@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-29T14:46:54",
-  "description": "## 1.0.0-dev.1 (2026-12-29)\n\n### ✨ New Features\n\n* add ignore audio focus patch for YouTube ([df3bcd9](https://github.com/Harshvdev/harshvdev-morphe-patches/commit/df3bcd9987fc36f13f638a27ff4a5aeb61e25a52))\n\n### 🐛 Bug Fixes\n\n* restore PATCHES_END marker in README ([4e15207](https://github.com/Harshvdev/harshvdev-morphe-patches/commit/4e152072dd90c5ab7b47c255c4ebfe0ea556b184))",
-  "download_url": "https://github.com/Harshvdev/harshvdev-morphe-patches/releases/download/v1.0.0-dev.1/patches-1.0.0-dev.1.mpp",
+  "created_at": "2026-12-29T14:49:40",
+  "description": "## 1.0.0 (2026-12-29)\n\n### ✨ New Features\n\n* add ignore audio focus patch for YouTube ([df3bcd9](https://github.com/Harshvdev/harshvdev-morphe-patches/commit/df3bcd9987fc36f13f638a27ff4a5aeb61e25a52))\n\n### 🐛 Bug Fixes\n\n* restore PATCHES_END marker in README ([4e15207](https://github.com/Harshvdev/harshvdev-morphe-patches/commit/4e152072dd90c5ab7b47c255c4ebfe0ea556b184))",
+  "download_url": "https://github.com/Harshvdev/harshvdev-morphe-patches/releases/download/v1.0.0/patches-1.0.0.mpp",
   "signature_download_url": "",
-  "version": "1.0.0-dev.1"
+  "version": "1.0.0"
 }
