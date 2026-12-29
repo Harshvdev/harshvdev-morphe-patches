@@ -10,17 +10,16 @@ plugins {
     alias(libs.plugins.animalsniffer)
 }
 
-group = "app.template"
+group = "io.github.harshvdev"
 
 patches {
-    // TODO: Update this section with your project details.
     about {
-        name = "UserXYZ Patches"
-        description = "Patches for apps I like"
-        source = "git@github.com:UserXYZ/morphe-patches.git"
-        author = "Awesome dev"
-        contact = "na"
-        website = "na"
+        name = "Harshvdev Morphe Patches"
+        description = "Custom Morphe patches, including Ignore audio focus for YouTube"
+        source = "https://github.com/Harshvdev/harshvdev-morphe-patches"
+        author = "Harshvdev"
+        contact = "https://github.com/Harshvdev/harshvdev-morphe-patches/issues"
+        website = "https://github.com/Harshvdev/harshvdev-morphe-patches"
         license = "GPLv3"
     }
 }
